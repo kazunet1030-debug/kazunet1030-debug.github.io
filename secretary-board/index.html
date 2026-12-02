@@ -10,6 +10,9 @@ h2,h3{color:#20305e}a{color:#365f8d}.panel,.task,.empty{background:linear-gradie
 :root{font-size:13px}body{line-height:1.4}header{padding:12px 20px}header>div,main{max-width:1440px}h1{font-size:1.35rem;margin:0 0 2px}h2{font-size:1.15rem;margin:0 0 8px}h3{font-size:1rem;margin:0 0 5px}p{line-height:1.4}main{padding:12px 16px 32px;display:flex;flex-direction:column}main>.toolbar,main>.summary,main>.view-controls,main>#list{order:-1}.overview,.role-grid{gap:8px}.panel,.task,.empty{background:#fff;border:1px solid #d8e0e9;border-radius:4px;box-shadow:none}.panel{padding:10px 12px}.panel ol{line-height:1.45}.permissions p,.zoom-info p,.role-card p{margin:4px 0}.info-grid{margin-top:8px}.details .zoom-info{margin-bottom:8px}.toolbar{gap:6px;margin:0 0 6px}.toolbar h2{margin:0 auto 0 0}button,.file-button{border-radius:4px;padding:5px 9px}.summary{margin:0 0 6px}.view-controls{gap:4px;margin-bottom:8px}.matrix{gap:10px}.quadrant,.matrix .quadrant:nth-child(n){background:#fff;border:1px solid #cfd9e5;border-radius:4px;padding:0;overflow:hidden}.quadrant h3,.matrix .quadrant:nth-child(n) h3{background:#1b2a52;color:#fff;padding:8px 10px;margin:0;font-size:1rem}.quadrant .notice{margin:8px 10px}.task,.quadrant .task{margin:0;border:0;border-bottom:1px solid #e2e8ef;border-radius:0}.task:last-child{border-bottom:0}.task-top{align-items:center;gap:7px;padding:6px 9px}.task input[type=checkbox]{width:15px;height:15px;margin:0}.task-open{display:flex;align-items:center;gap:8px;padding:0}.task-open:hover{background:#f3f7fb}.title{flex:1;min-width:0;line-height:1.35}.meta{display:flex;align-items:center;justify-content:flex-end;gap:4px;flex-wrap:wrap;margin:0;flex:none}.badge,.dm-status{font-size:.85rem;line-height:1.25;border-radius:3px;padding:2px 5px;white-space:nowrap}.done{background:#f6f8fb}.done .badge{background:#e8eef5;color:#70859b}.details{padding:9px 12px 10px}.details p{margin:0 0 8px}.actions{gap:5px}.empty{padding:12px}.dm-queue,.roles{margin-top:16px}.dm-queue>p,.roles>p{margin:0 0 8px}.dm-grid{gap:8px}.dm-card-head{gap:8px}.dm-card dl{margin:5px 0 0}.dm-card dt{margin-top:5px}.dm-card dd{margin:1px 0 0}.role-card{padding:10px 12px}.form-inner{padding:16px}form label{margin:9px 0 4px}input:not([type=checkbox]),textarea,select{padding:7px;border-radius:4px}textarea{min-height:75px}.form-actions{margin-top:12px}dialog{border-radius:6px}
 @media(max-width:650px){:root{font-size:13px}header{padding:12px 14px}main{padding:10px 10px 24px}.matrix,.role-grid,.overview,.grid{grid-template-columns:1fr}.toolbar h2{width:100%;margin-bottom:2px}.toolbar button,.file-button{flex-grow:1;text-align:center}.task-top{padding:8px}.task-open{flex-wrap:wrap;gap:4px 8px}.title{flex-basis:100%}.meta{justify-content:flex-start;flex-wrap:wrap}.badge,.dm-status{font-size:12px}}
 
+/* DM queue rows */
+.dm-grid{display:block;border:1px solid #d8e0e9;border-radius:4px;overflow:hidden;background:#fff}.dm-row{border-bottom:1px solid #e2e8ef}.dm-row:last-child{border-bottom:0}.dm-row summary{display:flex;align-items:center;gap:8px;padding:6px 9px;cursor:pointer;list-style:none}.dm-row summary::-webkit-details-marker{display:none}.dm-row summary::before{content:'▸';color:#365f8d;flex:none}.dm-row[open] summary::before{content:'▾'}.dm-row summary:hover{background:#f3f7fb}.dm-recipient{font-weight:700;overflow-wrap:anywhere}.dm-date{color:#536b86;white-space:nowrap}.dm-purpose{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#405a78}.dm-row dl{border-top:1px solid #dbe6f1;margin:0;padding:9px 12px 10px}.dm-row dt{font-weight:700;color:#203e69;margin-top:8px}.dm-row dt:first-child{margin-top:0}.dm-row dd{margin:2px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:650px){.dm-row summary{gap:5px;padding:8px}.dm-recipient,.dm-purpose{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dm-recipient{max-width:25%}.dm-date{font-size:.85rem}}
+
 </style></head><body><header><div><h1>秘書タスク管理ボード</h1><div>役割と権限を確認して、日々のタスクを整理します。</div></div></header><main>
 <section class="overview" aria-label="役割と権限"><div class="panel"><h2>秘書の役割7つ</h2><ol><li>スケジュール管理</li><li>面談サポート（前日までに準備メモ）</li><li>連絡の下書きと調整（DMは3〜5行、金額は出さない）</li><li>経理サポート（成約・決済・着金を分けて記録）</li><li>資料とデータ管理</li><li>運用の見守り（新規予約・要返信DM・期限切れチェック）</li><li>報告（朝のまとめ、週末の実績集計）</li></ol></div><div class="panel permissions"><h2>権限の線引き</h2><p><strong>秘書だけでよい</strong><br>確認・一覧化・下書き・準備メモ・期限リマインド</p><p><strong>本人の承認が必要</strong><br>送信・公開・予約変更・支払い・解約</p><p><strong>自分で決めない</strong><br>価格・契約・医療の内容</p></div></section>
 <section class="overview info-grid" aria-label="面談と共有の情報"><div class="panel zoom-info" id="zoom-info"><h2>面談用Zoomリンク</h2></div></section>
@@ -48,17 +51,19 @@ $('import').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{
     list.replaceChildren();
     if(!items.length){list.textContent='DM送信キューはありません。';return}
     for(const item of items){
-      const card=document.createElement('article');card.className='panel dm-card';
-      const head=document.createElement('div');head.className='dm-card-head';
-      const title=document.createElement('h3');title.textContent=item.to||'宛先未設定';
+      const row=document.createElement('details');row.className='dm-row';
+      const summary=document.createElement('summary');
+      const recipient=document.createElement('span');recipient.className='dm-recipient';recipient.textContent=item.to||'宛先未設定';
       const status=document.createElement('span');status.className='dm-status';status.textContent=item.status||'状態未設定';
-      head.append(title,status);card.append(head);
+      const date=document.createElement('span');date.className='dm-date';date.textContent=item.sent_at||'日時未記入';
+      const purpose=document.createElement('span');purpose.className='dm-purpose';purpose.textContent=item.purpose||'目的未記入';purpose.title=purpose.textContent;
+      summary.append(recipient,status,date,purpose);row.append(summary);
       const details=document.createElement('dl');
-      for(const [label,value] of [['Instagram',item.ig],['目的',item.purpose],['文面',item.text],['送信日時',item.sent_at],['返信メモ',item.reply]]){
+      for(const [label,value] of [['Instagram',item.ig],['目的',item.purpose],['文面',item.text],['返信メモ',item.reply]]){
         const dt=document.createElement('dt');dt.textContent=label;
         const dd=document.createElement('dd');dd.textContent=value||'未記入';details.append(dt,dd);
       }
-      card.append(details);list.append(card);
+      row.append(details);list.append(row);
     }
   } catch(error){list.textContent='DM送信キューを読み込めませんでした。時間をおいて再度お試しください。'}
 })();
