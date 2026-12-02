@@ -1,4 +1,20 @@
 [
-  {"to":"MARI","ig":"mari.0525.m（kaz_nshack）","purpose":"15分Zoomの日程提示（12/2 15:30か12/3 13:30）","text":"MARIさん、15分ほどZoomでお話ししませんか？ 今日12/2の15:30か、明日12/3の13:30はいかがでしょうか？ ご都合のよい方を教えてください","status":"送信済み","sent_at":"2026-12-02 10:05","reply":"返信待ち。来たら報告します"},
-  {"to":"深山あかね","ig":"mugenyume.akttm（kaz_nshack）","purpose":"12/3面談のZoomリンク送付（メール未達のため）","text":"12月3日（木）10:30からの面談、Zoomリンクはこちらです。https://us06web.zoom.us/j/81722165908?pwd=G2AnDiOzvnetHVLPbwI5NaGBsGsX2S.1 URLからそのまま入れます。当日よろしくお願いします。","status":"送信済み","sent_at":"2026-12-02 01:53","reply":"12/2 07:06にZoomリンクへの👍リアクションあり（確認済みの合図）。テキスト返信なし"}
+  {
+    "to": "MARI",
+    "ig": "mari.0525.m（kaz_nshack）",
+    "purpose": "15分Zoomの日程提示（12/2 15:30か12/3 13:30）",
+    "text": "MARIさん、15分ほどZoomでお話ししませんか？ 今日12/2の15:30か、明日12/3の13:30はいかがでしょうか？ ご都合のよい方を教えてください",
+    "status": "送信済み",
+    "sent_at": "2026-12-02 10:05",
+    "reply": "返信待ち。来たらMuseが報告します"
+  },
+  {
+    "to": "深山あかね",
+    "ig": "mugenyume.akttm（kaz_nshack）",
+    "purpose": "12/3面談のZoomリンク送付（メール未達のため）",
+    "text": "12月3日（木）10:30からの面談、Zoomリンクはこちらです。https://us06web.zoom.us/j/81722165908?pwd=G2AnDiOzvnetHVLPbwI5NaGBsGsX2S.1 URLからそのまま入れます。当日よろしくお願いします。",
+    "status": "送信済み",
+    "sent_at": "2026-12-02 01:53",
+    "reply": "12/2 07:06にZoomリンクへの👍リアクションあり。テキスト返信なし。"
+  }
 ]
